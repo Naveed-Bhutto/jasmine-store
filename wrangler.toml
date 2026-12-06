@@ -19,15 +19,15 @@ binding = "KV_CACHE"
 id = "21688baacfa54a82b0564de8dcfb7cdd" # Replace with: wrangler kv:namespace create KV_CACHE
 
 # 3. Cloudflare R2 Object Storage for Pakistani Payment Receipts
-[[r2_buckets]]
-binding = "R2_RECEIPTS"
-bucket_name = "jasmine-store-receipts" # Replace with: wrangler r2 bucket create jasmine-store-receipts
+# [[r2_buckets]]
+# binding = "R2_RECEIPTS"
+# bucket_name = "jasmine-store-receipts" # Replace with: wrangler r2 bucket create jasmine-store-receipts
 
 # 4. Public & Secure Environment Variables
 [vars]
 ENVIRONMENT = "production"
 SITE_URL = "https://jasminestore.pk"
-ALIEXPRESS_TRACKING_ID = "jasminestore_pk"
+ALIEXPRESS_TRACKING_ID = "jasminestore589"
 ADSENSE_PUB_ID = "ca-pub-1234567890123456"
 
 # Secrets to be set via: wrangler pages secret put <KEY>
