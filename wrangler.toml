@@ -1,0 +1,41 @@
+name = "jasmine-store"
+compatibility_date = "2024-11-01"
+pages_build_output_dir = "./dist"
+
+# ====================================================================
+# CLOUDFLARE FREE TIER RESOURCE BINDINGS ($0/MONTH)
+# ====================================================================
+
+# 1. Cloudflare D1 Serverless SQLite Database
+[[d1_databases]]
+binding = "DB"
+database_name = "jasmine-store-d1"
+database_id = "00000000-0000-0000-0000-000000000000" # Replace with: wrangler d1 create jasmine-store-d1
+migrations_dir = "migrations"
+
+# 2. Cloudflare KV for AliExpress API 6-Hour Caching
+[[kv_namespaces]]
+binding = "KV_CACHE"
+id = "00000000000000000000000000000000" # Replace with: wrangler kv:namespace create KV_CACHE
+
+# 3. Cloudflare R2 Object Storage for Pakistani Payment Receipts
+[[r2_buckets]]
+binding = "R2_RECEIPTS"
+bucket_name = "jasmine-store-receipts" # Replace with: wrangler r2 bucket create jasmine-store-receipts
+
+# 4. Public & Secure Environment Variables
+[vars]
+ENVIRONMENT = "production"
+SITE_URL = "https://jasminestore.pk"
+ALIEXPRESS_TRACKING_ID = "jasminestore_pk"
+ADSENSE_PUB_ID = "ca-pub-1234567890123456"
+
+# Secrets to be set via: wrangler pages secret put <KEY>
+# - ALIEXPRESS_APP_KEY
+# - ALIEXPRESS_APP_SECRET
+# - JWT_SECRET
+# - JAZZCASH_MERCHANT_ID
+# - JAZZCASH_PASSWORD
+# - JAZZCASH_SALT
+# - EASYPAISA_STORE_ID
+# - EASYPAISA_HASHKEY
