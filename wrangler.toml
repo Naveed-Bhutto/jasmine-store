@@ -32,6 +32,7 @@ ALIEXPRESS_TRACKING_ID = "jasminestore589"
 ADSENSE_PUB_ID = "ca-pub-1234567890123456"
 
 # Secrets to be set via: wrangler pages secret put <KEY>
+[Vars]
 ALIEXPRESS_APP_KEY = "543838"
 ALIEXPRESS_APP_SECRET = "ycKpBAcuHBrFQX1S5vyjfVS93BHKL2S7"
 ALIEXPRESS_TRACKING_ID = "jasminestore589"
