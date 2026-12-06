@@ -10,7 +10,7 @@ pages_build_output_dir = "./dist"
 [[d1_databases]]
 binding = "jasmine_store_d1"
 database_name = "jasmine-store-d1"
-database_id = "398abafb-0eca-45d7-a959-8fdae8d2307c" # Replace with: wrangler d1 create jasmine-store-d1
+database_id = "75248a3b-0e77-4be6-b53e-a42d79b8193f" # Replace with: wrangler d1 create jasmine-store-d1
 migrations_dir = "migrations"
 
 # 2. Cloudflare KV for AliExpress API 6-Hour Caching
