@@ -8,15 +8,15 @@ pages_build_output_dir = "./dist"
 
 # 1. Cloudflare D1 Serverless SQLite Database
 [[d1_databases]]
-binding = "DB"
+binding = "jasmine_store_d1"
 database_name = "jasmine-store-d1"
-database_id = "00000000-0000-0000-0000-000000000000" # Replace with: wrangler d1 create jasmine-store-d1
+database_id = "398abafb-0eca-45d7-a959-8fdae8d2307c" # Replace with: wrangler d1 create jasmine-store-d1
 migrations_dir = "migrations"
 
 # 2. Cloudflare KV for AliExpress API 6-Hour Caching
 [[kv_namespaces]]
 binding = "KV_CACHE"
-id = "00000000000000000000000000000000" # Replace with: wrangler kv:namespace create KV_CACHE
+id = "21688baacfa54a82b0564de8dcfb7cdd" # Replace with: wrangler kv:namespace create KV_CACHE
 
 # 3. Cloudflare R2 Object Storage for Pakistani Payment Receipts
 [[r2_buckets]]
