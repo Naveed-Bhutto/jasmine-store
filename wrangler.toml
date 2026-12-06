@@ -15,8 +15,8 @@ migrations_dir = "migrations"
 
 # 2. Cloudflare KV for AliExpress API 6-Hour Caching
 [[kv_namespaces]]
-binding = "KV_CACHE"
-id = "21688baacfa54a82b0564de8dcfb7cdd" # Replace with: wrangler kv:namespace create KV_CACHE
+binding = "BINDING_NAME"
+id = "4232891fd93c48888a5aabd411fa1882" # Replace with: wrangler kv:namespace create KV_CACHE
 
 # 3. Cloudflare R2 Object Storage for Pakistani Payment Receipts
 # [[r2_buckets]]
